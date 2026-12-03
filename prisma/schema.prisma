@@ -1,0 +1,128 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum Role {
+  STUDENT
+  LIBRARIAN
+  ADMIN
+}
+
+enum CopyStatus {
+  AVAILABLE
+  RESERVED
+  LOANED
+  RETIRED
+}
+
+enum ReservationStatus {
+  ACTIVE
+  CONVERTED
+  CANCELLED
+  EXPIRED
+}
+
+model User {
+  id                 Int      @id @default(autoincrement())
+  name               String
+  email              String   @unique
+  passwordHash       String
+  role               Role     @default(STUDENT)
+  mustChangePassword Boolean  @default(false)
+  deletedAt          DateTime?
+  createdAt          DateTime @default(now())
+
+  loans         Loan[]
+  reservations  Reservation[]
+  notifications Notification[]
+}
+
+model Category {
+  id    Int    @id @default(autoincrement())
+  name  String @unique
+  books Book[]
+}
+
+model Book {
+  id         Int       @id @default(autoincrement())
+  title      String
+  author     String
+  isbn       String    @unique
+  categoryId Int
+  deletedAt  DateTime?
+  createdAt  DateTime  @default(now())
+
+  category     Category      @relation(fields: [categoryId], references: [id], onDelete: Restrict)
+  copies       BookCopy[]
+  loans        Loan[]
+  reservations Reservation[]
+
+  @@index([categoryId])
+}
+
+model BookCopy {
+  id            Int        @id @default(autoincrement())
+  bookId        Int
+  inventoryCode String     @unique
+  status        CopyStatus @default(AVAILABLE)
+
+  book         Book          @relation(fields: [bookId], references: [id], onDelete: Restrict)
+  loans        Loan[]
+  reservations Reservation[]
+
+  @@index([bookId, status])
+}
+
+model Loan {
+  id                Int       @id @default(autoincrement())
+  userId            Int
+  bookId            Int
+  copyId            Int
+  borrowedAt        DateTime  @db.Date
+  dueAt             DateTime  @db.Date
+  returnedAt        DateTime? @db.Date
+  overdueNotifiedAt DateTime?
+
+  user User     @relation(fields: [userId], references: [id], onDelete: Restrict)
+  book Book     @relation(fields: [bookId], references: [id], onDelete: Restrict)
+  copy BookCopy @relation(fields: [copyId], references: [id], onDelete: Restrict)
+
+  @@index([userId, returnedAt])
+  @@index([bookId])
+  @@index([returnedAt, dueAt])
+}
+
+model Reservation {
+  id        Int               @id @default(autoincrement())
+  userId    Int
+  bookId    Int
+  copyId    Int
+  createdAt DateTime          @db.Date
+  expiresAt DateTime          @db.Date
+  status    ReservationStatus @default(ACTIVE)
+
+  user User     @relation(fields: [userId], references: [id], onDelete: Restrict)
+  book Book     @relation(fields: [bookId], references: [id], onDelete: Restrict)
+  copy BookCopy @relation(fields: [copyId], references: [id], onDelete: Restrict)
+
+  @@index([userId, status])
+  @@index([status, expiresAt])
+}
+
+model Notification {
+  id        Int       @id @default(autoincrement())
+  userId    Int
+  message   String
+  type      String    @default("INFO")
+  createdAt DateTime  @default(now())
+  readAt    DateTime?
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId, createdAt])
+}

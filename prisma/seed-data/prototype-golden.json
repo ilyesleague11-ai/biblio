@@ -1,0 +1,701 @@
+{
+  "generatedOn": "2026-11-28",
+  "counts": {
+    "users": 6,
+    "books": 25,
+    "copies": 49,
+    "loans": 23,
+    "activeLoans": 7,
+    "reservations": 2,
+    "notes": 4,
+    "categories": 5
+  },
+  "users": [
+    {
+      "id": 1,
+      "n": "Amine Ben Salah",
+      "e": "etudiant@univ.tn",
+      "r": "etudiant"
+    },
+    {
+      "id": 2,
+      "n": "Yasmine Trabelsi",
+      "e": "yasmine@univ.tn",
+      "r": "etudiant"
+    },
+    {
+      "id": 3,
+      "n": "Omar Gharbi",
+      "e": "omar@univ.tn",
+      "r": "etudiant"
+    },
+    {
+      "id": 4,
+      "n": "Salma Jaziri",
+      "e": "salma@univ.tn",
+      "r": "etudiant"
+    },
+    {
+      "id": 5,
+      "n": "Mme Karray",
+      "e": "biblio@univ.tn",
+      "r": "biblio"
+    },
+    {
+      "id": 6,
+      "n": "Karim Mansour",
+      "e": "admin@univ.tn",
+      "r": "admin"
+    }
+  ],
+  "books": [
+    {
+      "id": 1,
+      "t": "Introduction à l’algorithmique",
+      "a": "T. Cormen",
+      "c": "Informatique",
+      "isbn": "978-9973-1000",
+      "copies": 1
+    },
+    {
+      "id": 2,
+      "t": "Clean Code",
+      "a": "R. C. Martin",
+      "c": "Informatique",
+      "isbn": "978-9973-1037",
+      "copies": 2
+    },
+    {
+      "id": 3,
+      "t": "Bases de données relationnelles",
+      "a": "C. J. Date",
+      "c": "Informatique",
+      "isbn": "978-9973-1074",
+      "copies": 3
+    },
+    {
+      "id": 4,
+      "t": "Réseaux informatiques",
+      "a": "A. Tanenbaum",
+      "c": "Informatique",
+      "isbn": "978-9973-1111",
+      "copies": 1
+    },
+    {
+      "id": 5,
+      "t": "Intelligence artificielle : une approche moderne",
+      "a": "S. Russell",
+      "c": "Informatique",
+      "isbn": "978-9973-1148",
+      "copies": 2
+    },
+    {
+      "id": 6,
+      "t": "Apprentissage automatique avec Scikit-Learn",
+      "a": "A. Géron",
+      "c": "Informatique",
+      "isbn": "978-9973-1185",
+      "copies": 3
+    },
+    {
+      "id": 7,
+      "t": "Systèmes d’exploitation",
+      "a": "A. Silberschatz",
+      "c": "Informatique",
+      "isbn": "978-9973-1222",
+      "copies": 1
+    },
+    {
+      "id": 8,
+      "t": "Une brève histoire du temps",
+      "a": "S. Hawking",
+      "c": "Sciences",
+      "isbn": "978-9973-1259",
+      "copies": 2
+    },
+    {
+      "id": 9,
+      "t": "Le Gène égoïste",
+      "a": "R. Dawkins",
+      "c": "Sciences",
+      "isbn": "978-9973-1296",
+      "copies": 3
+    },
+    {
+      "id": 10,
+      "t": "La Structure des révolutions scientifiques",
+      "a": "T. Kuhn",
+      "c": "Sciences",
+      "isbn": "978-9973-1333",
+      "copies": 1
+    },
+    {
+      "id": 11,
+      "t": "Cosmos",
+      "a": "C. Sagan",
+      "c": "Sciences",
+      "isbn": "978-9973-1370",
+      "copies": 2
+    },
+    {
+      "id": 12,
+      "t": "Le Hasard et la nécessité",
+      "a": "J. Monod",
+      "c": "Sciences",
+      "isbn": "978-9973-1407",
+      "copies": 3
+    },
+    {
+      "id": 13,
+      "t": "L’Étranger",
+      "a": "A. Camus",
+      "c": "Littérature",
+      "isbn": "978-9973-1444",
+      "copies": 1
+    },
+    {
+      "id": 14,
+      "t": "Les Misérables",
+      "a": "V. Hugo",
+      "c": "Littérature",
+      "isbn": "978-9973-1481",
+      "copies": 2
+    },
+    {
+      "id": 15,
+      "t": "Le Petit Prince",
+      "a": "A. de Saint-Exupéry",
+      "c": "Littérature",
+      "isbn": "978-9973-1518",
+      "copies": 3
+    },
+    {
+      "id": 16,
+      "t": "La Statue de sel",
+      "a": "A. Memmi",
+      "c": "Littérature",
+      "isbn": "978-9973-1555",
+      "copies": 1
+    },
+    {
+      "id": 17,
+      "t": "Madame Bovary",
+      "a": "G. Flaubert",
+      "c": "Littérature",
+      "isbn": "978-9973-1592",
+      "copies": 2
+    },
+    {
+      "id": 18,
+      "t": "Le Vieil Homme et la mer",
+      "a": "E. Hemingway",
+      "c": "Littérature",
+      "isbn": "978-9973-1629",
+      "copies": 3
+    },
+    {
+      "id": 19,
+      "t": "Sapiens",
+      "a": "Y. N. Harari",
+      "c": "Histoire",
+      "isbn": "978-9973-1666",
+      "copies": 1
+    },
+    {
+      "id": 20,
+      "t": "La Méditerranée",
+      "a": "F. Braudel",
+      "c": "Histoire",
+      "isbn": "978-9973-1703",
+      "copies": 2
+    },
+    {
+      "id": 21,
+      "t": "Histoire du Maghreb",
+      "a": "A. Laroui",
+      "c": "Histoire",
+      "isbn": "978-9973-1740",
+      "copies": 3
+    },
+    {
+      "id": 22,
+      "t": "Les Origines du totalitarisme",
+      "a": "H. Arendt",
+      "c": "Histoire",
+      "isbn": "978-9973-1777",
+      "copies": 1
+    },
+    {
+      "id": 23,
+      "t": "Le Capital au XXIe siècle",
+      "a": "T. Piketty",
+      "c": "Économie",
+      "isbn": "978-9973-1814",
+      "copies": 2
+    },
+    {
+      "id": 24,
+      "t": "Principes d’économie",
+      "a": "G. Mankiw",
+      "c": "Économie",
+      "isbn": "978-9973-1851",
+      "copies": 3
+    },
+    {
+      "id": 25,
+      "t": "Système 1, Système 2",
+      "a": "D. Kahneman",
+      "c": "Économie",
+      "isbn": "978-9973-1888",
+      "copies": 1
+    }
+  ],
+  "loans": [
+    {
+      "id": 149,
+      "u": 1,
+      "b": 1,
+      "c": 100,
+      "out": "2026-09-29",
+      "due": "2026-10-13",
+      "ret": "2026-10-09"
+    },
+    {
+      "id": 150,
+      "u": 1,
+      "b": 2,
+      "c": 101,
+      "out": "2026-10-14",
+      "due": "2026-10-28",
+      "ret": "2026-10-24"
+    },
+    {
+      "id": 151,
+      "u": 1,
+      "b": 4,
+      "c": 106,
+      "out": "2026-10-19",
+      "due": "2026-11-02",
+      "ret": "2026-10-29"
+    },
+    {
+      "id": 152,
+      "u": 1,
+      "b": 8,
+      "c": 113,
+      "out": "2026-10-29",
+      "due": "2026-11-12",
+      "ret": "2026-11-08"
+    },
+    {
+      "id": 153,
+      "u": 1,
+      "b": 3,
+      "c": 103,
+      "out": "2026-11-16",
+      "due": "2026-11-30",
+      "ret": null
+    },
+    {
+      "id": 154,
+      "u": 1,
+      "b": 6,
+      "c": 109,
+      "out": "2026-11-08",
+      "due": "2026-11-22",
+      "ret": null,
+      "nt": 1
+    },
+    {
+      "id": 155,
+      "u": 2,
+      "b": 13,
+      "c": 124,
+      "out": "2026-10-09",
+      "due": "2026-10-23",
+      "ret": "2026-10-19"
+    },
+    {
+      "id": 156,
+      "u": 2,
+      "b": 14,
+      "c": 125,
+      "out": "2026-11-03",
+      "due": "2026-11-17",
+      "ret": null,
+      "nt": 1
+    },
+    {
+      "id": 157,
+      "u": 2,
+      "b": 18,
+      "c": 133,
+      "out": "2026-11-22",
+      "due": "2026-12-06",
+      "ret": null
+    },
+    {
+      "id": 158,
+      "u": 3,
+      "b": 19,
+      "c": 136,
+      "out": "2026-11-10",
+      "due": "2026-11-24",
+      "ret": null,
+      "nt": 1
+    },
+    {
+      "id": 159,
+      "u": 3,
+      "b": 23,
+      "c": 143,
+      "out": "2026-10-29",
+      "due": "2026-11-12",
+      "ret": "2026-11-06"
+    },
+    {
+      "id": 160,
+      "u": 3,
+      "b": 5,
+      "c": 107,
+      "out": "2026-11-25",
+      "due": "2026-12-09",
+      "ret": null
+    },
+    {
+      "id": 161,
+      "u": 4,
+      "b": 7,
+      "c": 112,
+      "out": "2026-10-24",
+      "due": "2026-11-07",
+      "ret": "2026-10-31"
+    },
+    {
+      "id": 162,
+      "u": 4,
+      "b": 15,
+      "c": 127,
+      "out": "2026-11-24",
+      "due": "2026-12-08",
+      "ret": null
+    },
+    {
+      "id": 163,
+      "u": 2,
+      "b": 2,
+      "c": 101,
+      "out": "2026-10-21",
+      "due": "2026-11-04",
+      "ret": "2026-10-29"
+    },
+    {
+      "id": 164,
+      "u": 3,
+      "b": 2,
+      "c": 101,
+      "out": "2026-11-04",
+      "due": "2026-11-18",
+      "ret": "2026-11-13"
+    },
+    {
+      "id": 165,
+      "u": 4,
+      "b": 2,
+      "c": 101,
+      "out": "2026-11-18",
+      "due": "2026-12-02",
+      "ret": "2026-11-25"
+    },
+    {
+      "id": 166,
+      "u": 3,
+      "b": 1,
+      "c": 100,
+      "out": "2026-10-26",
+      "due": "2026-11-09",
+      "ret": "2026-11-04"
+    },
+    {
+      "id": 167,
+      "u": 4,
+      "b": 1,
+      "c": 100,
+      "out": "2026-11-15",
+      "due": "2026-11-29",
+      "ret": "2026-11-22"
+    },
+    {
+      "id": 168,
+      "u": 2,
+      "b": 1,
+      "c": 100,
+      "out": "2026-11-11",
+      "due": "2026-11-25",
+      "ret": "2026-11-19"
+    },
+    {
+      "id": 169,
+      "u": 2,
+      "b": 5,
+      "c": 108,
+      "out": "2026-11-09",
+      "due": "2026-11-23",
+      "ret": "2026-11-16"
+    },
+    {
+      "id": 170,
+      "u": 2,
+      "b": 8,
+      "c": 113,
+      "out": "2026-11-01",
+      "due": "2026-11-15",
+      "ret": "2026-11-08"
+    },
+    {
+      "id": 171,
+      "u": 3,
+      "b": 8,
+      "c": 113,
+      "out": "2026-11-16",
+      "due": "2026-11-30",
+      "ret": "2026-11-24"
+    }
+  ],
+  "reservations": [
+    {
+      "id": 172,
+      "u": 4,
+      "b": 9,
+      "c": 115,
+      "d": "2026-11-28",
+      "exp": "2026-12-01"
+    },
+    {
+      "id": 173,
+      "u": 2,
+      "b": 12,
+      "c": 121,
+      "d": "2026-11-28",
+      "exp": "2026-12-01"
+    }
+  ],
+  "copyStatus": {
+    "dispo": 40,
+    "prete": 7,
+    "reserve": 2
+  },
+  "student": {
+    "etudiant@univ.tn": {
+      "activeLoans": 2,
+      "overdue": 1,
+      "reservations": 0,
+      "booksRead": 4,
+      "recommendations": [
+        {
+          "bookId": 5,
+          "title": "Intelligence artificielle : une approche moderne",
+          "score": 70,
+          "pertinence": 70,
+          "why": "83 % de vos emprunts sont en Informatique · 2 lecteurs aux goûts proches l’ont emprunté"
+        },
+        {
+          "bookId": 7,
+          "title": "Systèmes d’exploitation",
+          "score": 60,
+          "pertinence": 60,
+          "why": "83 % de vos emprunts sont en Informatique · 1 lecteur aux goûts proches l’a emprunté"
+        },
+        {
+          "bookId": 13,
+          "title": "L’Étranger",
+          "score": 10,
+          "pertinence": 10,
+          "why": "1 lecteur aux goûts proches l’a emprunté"
+        },
+        {
+          "bookId": 14,
+          "title": "Les Misérables",
+          "score": 10,
+          "pertinence": 10,
+          "why": "1 lecteur aux goûts proches l’a emprunté"
+        }
+      ]
+    },
+    "yasmine@univ.tn": {
+      "activeLoans": 2,
+      "overdue": 1,
+      "reservations": 1,
+      "booksRead": 5,
+      "recommendations": [
+        {
+          "bookId": 15,
+          "title": "Le Petit Prince",
+          "score": 38.57142857142857,
+          "pertinence": 39,
+          "why": "43 % de vos emprunts sont en Littérature · 1 lecteur aux goûts proches l’a emprunté"
+        },
+        {
+          "bookId": 3,
+          "title": "Bases de données relationnelles",
+          "score": 31.428571428571427,
+          "pertinence": 31,
+          "why": "43 % de vos emprunts sont en Informatique · 1 lecteur aux goûts proches l’a emprunté"
+        },
+        {
+          "bookId": 4,
+          "title": "Réseaux informatiques",
+          "score": 31.428571428571427,
+          "pertinence": 31,
+          "why": "43 % de vos emprunts sont en Informatique · 1 lecteur aux goûts proches l’a emprunté"
+        },
+        {
+          "bookId": 6,
+          "title": "Apprentissage automatique avec Scikit-Learn",
+          "score": 31.428571428571427,
+          "pertinence": 31,
+          "why": "43 % de vos emprunts sont en Informatique · 1 lecteur aux goûts proches l’a emprunté"
+        }
+      ]
+    },
+    "omar@univ.tn": {
+      "activeLoans": 2,
+      "overdue": 1,
+      "reservations": 0,
+      "booksRead": 4,
+      "recommendations": [
+        {
+          "bookId": 3,
+          "title": "Bases de données relationnelles",
+          "score": 39.16666666666667,
+          "pertinence": 39,
+          "why": "50 % de vos emprunts sont en Informatique · 1 lecteur aux goûts proches l’a emprunté"
+        },
+        {
+          "bookId": 4,
+          "title": "Réseaux informatiques",
+          "score": 39.16666666666667,
+          "pertinence": 39,
+          "why": "50 % de vos emprunts sont en Informatique · 1 lecteur aux goûts proches l’a emprunté"
+        },
+        {
+          "bookId": 6,
+          "title": "Apprentissage automatique avec Scikit-Learn",
+          "score": 39.16666666666667,
+          "pertinence": 39,
+          "why": "50 % de vos emprunts sont en Informatique · 1 lecteur aux goûts proches l’a emprunté"
+        },
+        {
+          "bookId": 7,
+          "title": "Systèmes d’exploitation",
+          "score": 39.16666666666667,
+          "pertinence": 39,
+          "why": "50 % de vos emprunts sont en Informatique · 1 lecteur aux goûts proches l’a emprunté"
+        }
+      ]
+    },
+    "salma@univ.tn": {
+      "activeLoans": 1,
+      "overdue": 0,
+      "reservations": 1,
+      "booksRead": 3,
+      "recommendations": [
+        {
+          "bookId": 5,
+          "title": "Intelligence artificielle : une approche moderne",
+          "score": 57.5,
+          "pertinence": 58,
+          "why": "75 % de vos emprunts sont en Informatique · 2 lecteurs aux goûts proches l’ont emprunté"
+        },
+        {
+          "bookId": 3,
+          "title": "Bases de données relationnelles",
+          "score": 47.5,
+          "pertinence": 48,
+          "why": "75 % de vos emprunts sont en Informatique · 1 lecteur aux goûts proches l’a emprunté"
+        },
+        {
+          "bookId": 4,
+          "title": "Réseaux informatiques",
+          "score": 47.5,
+          "pertinence": 48,
+          "why": "75 % de vos emprunts sont en Informatique · 1 lecteur aux goûts proches l’a emprunté"
+        },
+        {
+          "bookId": 6,
+          "title": "Apprentissage automatique avec Scikit-Learn",
+          "score": 47.5,
+          "pertinence": 48,
+          "why": "75 % de vos emprunts sont en Informatique · 1 lecteur aux goûts proches l’a emprunté"
+        }
+      ]
+    }
+  },
+  "librarian": {
+    "books": 25,
+    "activeLoans": 7,
+    "overdue": 3,
+    "availableCopies": 40
+  },
+  "admin": {
+    "users": 6,
+    "books": 25,
+    "loansTotal": 23,
+    "overdue": 3,
+    "loansByCategory": {
+      "Informatique": 14,
+      "Sciences": 3,
+      "Littérature": 4,
+      "Histoire": 1,
+      "Économie": 1
+    },
+    "loansPerWeek_oldestFirst": [
+      [
+        5,
+        3
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        0,
+        3
+      ]
+    ],
+    "popular": [
+      [
+        "Introduction à l’algorithmique",
+        4
+      ],
+      [
+        "Clean Code",
+        4
+      ],
+      [
+        "Une brève histoire du temps",
+        3
+      ],
+      [
+        "Intelligence artificielle : une approche moderne",
+        2
+      ],
+      [
+        "Bases de données relationnelles",
+        1
+      ]
+    ]
+  }
+}
